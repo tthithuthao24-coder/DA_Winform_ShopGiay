@@ -1,0 +1,1358 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|d:\\baitapcode\\c#\\ltw\u0026damh_nhom7\\shopbangiay_nhom7\\shopbangiay_demo_background\\do_an_mon_hoc\\do_an_mon_hoc\\trangchu_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\trangchu_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\trangdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\trangdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\trangchu_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\trangchu_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\trangchu_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\trangchu_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_thongtincanhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_thongtincanhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\report2.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\report2.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\report1.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\report1.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\donhangnv.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\donhangnv.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\doanhthutheongay.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\doanhthutheongay.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\doanhthutheongay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\doanhthutheongay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bieudo.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bieudo.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dal\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dal\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bll\\hoadonbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bll\\hoadonbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dal\\hoadondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dal\\hoadondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dto\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dto\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dal\\donhangdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dal\\donhangdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dal\\doanhthuchartdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dal\\doanhthuchartdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\trangchu_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\trangchu_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bll\\doanhthuchartbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bll\\doanhthuchartbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\trangdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\trangdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dal\\doanhthudal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dal\\doanhthudal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bll\\doanhthubll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bll\\doanhthubll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bll\\donhangbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bll\\donhangbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dal\\doanhthurpdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dal\\doanhthurpdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bll\\doanhthurpbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bll\\doanhthurpbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\doanhthutheongay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\doanhthutheongay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dal\\donhangnvdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dal\\donhangnvdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_donhangnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_donhangnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_donhangnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_donhangnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\trang_inhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\trang_inhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_sanpham_nv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_sanpham_nv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bll\\donhangnvbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bll\\donhangnvbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dto\\donhangnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dto\\donhangnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dto\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dto\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dto\\doanhthurp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dto\\doanhthurp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dto\\doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dto\\doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dto\\hdreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dto\\hdreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bll\\productbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bll\\productbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bll\\khachhangbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bll\\khachhangbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dal\\chitiethoadondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dal\\chitiethoadondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dto\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dto\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\trang_inhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\trang_inhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_sanpham_nv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_sanpham_nv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dal\\hdreportdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dal\\hdreportdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dal\\khachhangdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dal\\khachhangdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dal\\nhanviendal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dal\\nhanviendal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bll\\employeeinfobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bll\\employeeinfobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dal\\sanphamdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dal\\sanphamdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dto\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dto\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dto\\chitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dto\\chitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bll\\hdreportbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bll\\hdreportbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bll\\chitiethoadonbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bll\\chitiethoadonbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_trangchu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_trangchu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_donhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_donhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dto\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dto\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\dto\\nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\dto\\nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_themnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_themnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_themnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_themnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_sanpham.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_sanpham.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bll\\nhacungcapbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bll\\nhacungcapbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\uc_thongtincanhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\uc_thongtincanhan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\bll\\loginbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F620D269-B66B-4DB2-AC75-3B9A7144FA38}|Do_An_Mon_Hoc\\Do_An_Mon_Hoc.csproj|solutionrelative:do_an_mon_hoc\\bll\\loginbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\do_an_mon_hoc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TrangChu_Admin.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangChu_Admin.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\TrangChu_Admin.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangChu_Admin.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangChu_Admin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T04:56:30.903Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrangChu_NhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangChu_NhanVien.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\TrangChu_NhanVien.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangChu_NhanVien.cs [Design]",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\TrangChu_NhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-30T04:52:49.358Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UC_hoadon.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_hoadon.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_hoadon.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_hoadon.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_hoadon.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAADgvykAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T15:45:55.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TrangDangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangDangNhap.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\TrangDangNhap.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangDangNhap.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T09:26:19.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UC_NhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_NhanVien.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_NhanVien.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_NhanVien.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_NhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T10:25:03.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UC_hoadon.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_hoadon.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_hoadon.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_hoadon.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_hoadon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T15:39:31.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UC_KhachHang.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_KhachHang.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_KhachHang.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_KhachHang.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_KhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T16:37:18.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TrangChu_NhanVien.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangChu_NhanVien.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\TrangChu_NhanVien.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangChu_NhanVien.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\TrangChu_NhanVien.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwIcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T07:43:10.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UC_TrangChu.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_TrangChu.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_TrangChu.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_TrangChu.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_TrangChu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T05:36:58.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UC_ThongTinCaNhan.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_ThongTinCaNhan.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_ThongTinCaNhan.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_ThongTinCaNhan.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_ThongTinCaNhan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T11:33:39.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Program.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\Program.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Program.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T09:37:30.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Report1.rdlc [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Report1.rdlc",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\Report1.rdlc",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Report1.rdlc [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Report1.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2025-05-03T09:10:43.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Report2.rdlc [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Report2.rdlc",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\Report2.rdlc",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Report2.rdlc [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Report2.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2025-05-05T07:57:02.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "productCard.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\productCard.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\productCard.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\productCard.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\productCard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T06:15:56.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\packages.config",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\packages.config",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\packages.config",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-06T17:19:27.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DoanhThuTheoNgay.rdlc [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DoanhThuTheoNgay.rdlc",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DoanhThuTheoNgay.rdlc",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DoanhThuTheoNgay.rdlc [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DoanhThuTheoNgay.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2025-05-05T10:31:12.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DonHangNV.rdlc [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DonHangNV.rdlc",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DonHangNV.rdlc",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DonHangNV.rdlc [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DonHangNV.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2025-05-05T11:25:18.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DoanhThuTheoNgay.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DoanhThuTheoNgay.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DoanhThuTheoNgay.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DoanhThuTheoNgay.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DoanhThuTheoNgay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T10:30:14.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BieuDo.rdlc [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BieuDo.rdlc",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BieuDo.rdlc",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BieuDo.rdlc [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\moinhta_BIHCTHI\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BieuDo.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2025-05-05T12:23:39.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\DataProvider.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DAL\\DataProvider.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\DataProvider.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DAL\\DataProvider.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T07:08:00.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HOADONBLL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\HOADONBLL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BLL\\HOADONBLL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\HOADONBLL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\BLL\\HOADONBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T15:42:32.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HOADONDAL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\HOADONDAL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DAL\\HOADONDAL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\HOADONDAL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DAL\\HOADONDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T15:41:28.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HOADON.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\HOADON.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DTO\\HOADON.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\HOADON.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DTO\\HOADON.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T15:40:27.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DonHangDAL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\DonHangDAL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DAL\\DonHangDAL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\DonHangDAL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DAL\\DonHangDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T07:02:30.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DoanhThuChartDAL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\DoanhThuChartDAL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DAL\\DoanhThuChartDAL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\DoanhThuChartDAL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DAL\\DoanhThuChartDAL.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwBwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T14:31:32.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UC_TrangChu.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_TrangChu.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_TrangChu.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_TrangChu.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_TrangChu.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T14:29:29.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TrangChu_Admin.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangChu_Admin.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\TrangChu_Admin.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangChu_Admin.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\TrangChu_Admin.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAtwFoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T07:27:33.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DoanhThuChartBLL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\DoanhThuChartBLL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BLL\\DoanhThuChartBLL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\DoanhThuChartBLL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\BLL\\DoanhThuChartBLL.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwEEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T14:30:31.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UC_SanPham.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_SanPham.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_SanPham.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_SanPham.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_SanPham.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAgwLwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T07:51:17.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UC_SanPham.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_SanPham.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_SanPham.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_SanPham.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_SanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T09:38:00.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TrangDangNhap.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangDangNhap.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\TrangDangNhap.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\TrangDangNhap.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\TrangDangNhap.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAApwFQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T06:57:31.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Form1.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T12:29:21.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DoanhThuDAL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\DoanhThuDAL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DAL\\DoanhThuDAL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\DoanhThuDAL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DAL\\DoanhThuDAL.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwBkAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T07:49:43.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Form1.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Form1.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Form1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T12:29:32.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DoanhThuBLL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\DoanhThuBLL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BLL\\DoanhThuBLL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\DoanhThuBLL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\BLL\\DoanhThuBLL.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T07:49:55.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DonHangBLL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\DonHangBLL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BLL\\DonHangBLL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\DonHangBLL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\BLL\\DonHangBLL.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwDEAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T07:02:40.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UC_DoanhThu.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DoanhThu.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_DoanhThu.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DoanhThu.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_DoanhThu.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAcwEgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T08:16:09.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UC_DoanhThu.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DoanhThu.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_DoanhThu.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DoanhThu.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DoanhThu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T06:23:35.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DoanhThuRPDAL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\DoanhThuRPDAL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DAL\\DoanhThuRPDAL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\DoanhThuRPDAL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DAL\\DoanhThuRPDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T10:24:00.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DoanhThuRPBLL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\DoanhThuRPBLL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BLL\\DoanhThuRPBLL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\DoanhThuRPBLL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\BLL\\DoanhThuRPBLL.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwCMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T10:26:38.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DoanhThuTheoNgay.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DoanhThuTheoNgay.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DoanhThuTheoNgay.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DoanhThuTheoNgay.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DoanhThuTheoNgay.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA1wBsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T10:36:13.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DonHangNVDAL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\DonHangNVDAL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DAL\\DonHangNVDAL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\DonHangNVDAL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DAL\\DonHangNVDAL.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwEEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T11:10:19.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UC_DonHangNV.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DonHangNV.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_DonHangNV.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DonHangNV.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_DonHangNV.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAMwD0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T11:13:10.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "UC_DonHangNV.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DonHangNV.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_DonHangNV.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DonHangNV.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DonHangNV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T11:06:41.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Trang_InHoaDon.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Trang_InHoaDon.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\Trang_InHoaDon.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Trang_InHoaDon.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Trang_InHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T04:50:53.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UC_DonHang.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DonHang.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_DonHang.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DonHang.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DonHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T05:37:25.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UC_DonHang.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DonHang.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_DonHang.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DonHang.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_DonHang.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwHgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T06:03:34.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UC_SanPham_NV.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_SanPham_NV.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_SanPham_NV.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_SanPham_NV.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_SanPham_NV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T10:21:20.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UC_NhanVien.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_NhanVien.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_NhanVien.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_NhanVien.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_NhanVien.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T11:08:36.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "DonHangNVBLL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\DonHangNVBLL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BLL\\DonHangNVBLL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\DonHangNVBLL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\BLL\\DonHangNVBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T11:11:23.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DONHANGNV.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\DONHANGNV.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DTO\\DONHANGNV.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\DONHANGNV.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DTO\\DONHANGNV.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwB8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T11:09:08.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DONHANG.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\DONHANG.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DTO\\DONHANG.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\DONHANG.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DTO\\DONHANG.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T06:59:02.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "DoanhThuRP.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\DoanhThuRP.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DTO\\DoanhThuRP.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\DoanhThuRP.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DTO\\DoanhThuRP.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T10:18:01.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "DoanhThu.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\DoanhThu.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DTO\\DoanhThu.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\DoanhThu.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DTO\\DoanhThu.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwBkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T07:42:57.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "HDREPORT.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\HDREPORT.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DTO\\HDREPORT.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\HDREPORT.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DTO\\HDREPORT.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T07:00:33.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ProductBLL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\ProductBLL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BLL\\ProductBLL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\ProductBLL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\BLL\\ProductBLL.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowFcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T07:09:52.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "KhachHangBLL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\KhachHangBLL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BLL\\KhachHangBLL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\KhachHangBLL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\BLL\\KhachHangBLL.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T03:21:33.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ChiTietHoaDonDAL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\ChiTietHoaDonDAL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DAL\\ChiTietHoaDonDAL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\ChiTietHoaDonDAL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DAL\\ChiTietHoaDonDAL.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T08:06:56.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "KHACHHANG.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\KHACHHANG.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DTO\\KHACHHANG.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\KHACHHANG.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DTO\\KHACHHANG.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T03:17:17.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Trang_InHoaDon.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Trang_InHoaDon.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\Trang_InHoaDon.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\Trang_InHoaDon.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\Trang_InHoaDon.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwC0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T07:23:30.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "UC_SanPham_NV.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_SanPham_NV.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_SanPham_NV.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_SanPham_NV.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_SanPham_NV.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAIwGsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T14:31:49.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "productCard.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\productCard.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\productCard.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\productCard.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\productCard.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T06:18:09.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "HdReportDAL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\HdReportDAL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DAL\\HdReportDAL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\HdReportDAL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DAL\\HdReportDAL.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwB0AAACEAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T07:06:51.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "KhachHangDAL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\KhachHangDAL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DAL\\KhachHangDAL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\KhachHangDAL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DAL\\KhachHangDAL.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwEMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T03:19:29.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "NhanVienDAL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\NhanVienDAL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DAL\\NhanVienDAL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\NhanVienDAL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DAL\\NhanVienDAL.cs",
+              "ViewState": "AgIAAA8BAAAA//////8pwCoBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T07:08:22.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "EmployeeInfoBLL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\EmployeeInfoBLL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BLL\\EmployeeInfoBLL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\EmployeeInfoBLL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\BLL\\EmployeeInfoBLL.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAAAgBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T07:09:35.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "SanPhamDAL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\SanPhamDAL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DAL\\SanPhamDAL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DAL\\SanPhamDAL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DAL\\SanPhamDAL.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAiwFgAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T07:08:44.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "NHANVIEN.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\NHANVIEN.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DTO\\NHANVIEN.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\NHANVIEN.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DTO\\NHANVIEN.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAwwDcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T07:07:02.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "CHITIETHOADON.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\CHITIETHOADON.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DTO\\CHITIETHOADON.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\CHITIETHOADON.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DTO\\CHITIETHOADON.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAvwCUAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T07:12:43.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "HdReportBLL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\HdReportBLL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BLL\\HdReportBLL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\HdReportBLL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\BLL\\HdReportBLL.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwCMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T07:08:37.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ChiTietHoaDonBLL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\ChiTietHoaDonBLL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BLL\\ChiTietHoaDonBLL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\ChiTietHoaDonBLL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\BLL\\ChiTietHoaDonBLL.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T08:07:11.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "UC_TrangChu.Designer.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_TrangChu.Designer.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_TrangChu.Designer.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_TrangChu.Designer.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_TrangChu.Designer.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswCYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T09:29:27.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "UC_DonHang.Designer.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DonHang.Designer.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_DonHang.Designer.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_DonHang.Designer.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_DonHang.Designer.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAWwK8BAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T07:22:43.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "UC_NhaCungCap.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_NhaCungCap.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_NhaCungCap.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_NhaCungCap.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_NhaCungCap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T11:08:29.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "SANPHAM.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\SANPHAM.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DTO\\SANPHAM.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\SANPHAM.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DTO\\SANPHAM.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA7wDEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T07:07:19.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "NHACUNGCAP.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\NHACUNGCAP.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\DTO\\NHACUNGCAP.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\DTO\\NHACUNGCAP.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\DTO\\NHACUNGCAP.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T07:07:32.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "UC_ThemNhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_ThemNhanVien.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_ThemNhanVien.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_ThemNhanVien.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_ThemNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T11:27:11.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "UC_ThemNhanVien.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_ThemNhanVien.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_ThemNhanVien.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_ThemNhanVien.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_ThemNhanVien.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAYwG4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T05:58:47.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "UC_SanPham.Designer.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_SanPham.Designer.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_SanPham.Designer.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_SanPham.Designer.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_SanPham.Designer.cs",
+              "ViewState": "AgIAAEgCAAAAAAAAAAAQwF8CAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T04:44:23.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "UC_KhachHang.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_KhachHang.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_KhachHang.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_KhachHang.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_KhachHang.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAiwFMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T03:22:35.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "UC_NhaCungCap.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_NhaCungCap.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_NhaCungCap.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_NhaCungCap.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_NhaCungCap.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAWwE4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T15:38:03.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "NhaCungCapBLL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\NhaCungCapBLL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BLL\\NhaCungCapBLL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\NhaCungCapBLL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\BLL\\NhaCungCapBLL.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAUwJUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T07:50:51.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "UC_ThongTinCaNhan.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_ThongTinCaNhan.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\UC_ThongTinCaNhan.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\UC_ThongTinCaNhan.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\UC_ThongTinCaNhan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T06:49:24.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "LoginBLL.cs",
+              "DocumentMoniker": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\LoginBLL.cs",
+              "RelativeDocumentMoniker": "Do_An_Mon_Hoc\\BLL\\LoginBLL.cs",
+              "ToolTip": "D:\\BAITAPCODE\\C#\\LTW\u0026DAMH_NHOM7\\SHOPBANGIAY_Nhom7\\SHOPBANGIAY_DEMO_BACKGROUND\\Do_An_Mon_Hoc\\Do_An_Mon_Hoc\\BLL\\LoginBLL.cs",
+              "RelativeToolTip": "Do_An_Mon_Hoc\\BLL\\LoginBLL.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T07:09:13.217Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
